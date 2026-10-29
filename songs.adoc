@@ -2,7 +2,7 @@
 
 :author: Tom Swan
 :email: <tom@tomswan.com>
-:copyright: © 2025 by Tom Swan
+:copyright: © 2026 by Tom Swan
 :icons: font
 :sectanchors:
 :imagesdir: image
