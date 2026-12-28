@@ -1,0 +1,2 @@
+^s| [big]#The Winner Takes It All#
+image:button-lyrics.png[Lyrics, window=_blank, link=https://www.azlyrics.com/lyrics/abba/thewinnertakesitall.html]
